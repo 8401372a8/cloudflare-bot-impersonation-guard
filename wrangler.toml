@@ -1,0 +1,10 @@
+name = "cloudflare-bot-impersonation-guard"
+main = "src/index.ts"
+compatibility_date = "2026-01-01"
+
+[vars]
+ACTION = "allow"
+
+# Optional: set an origin to proxy requests
+# ORIGIN_URL = "https://example.com"
+
